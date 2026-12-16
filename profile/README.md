@@ -28,7 +28,32 @@ downloads are at [phosphor-works.org](https://phosphor-works.org/).
 
 The libraries are LGPL-2.1-or-later, and the apps are GPL-3.0-or-later.
 
+## Design
+
+| Repository | What it is |
+| --- | --- |
+| [design-language](https://github.com/phosphorworks/design-language) | Color, type, space and motion tokens, a Qt Quick Controls style and a storybook |
+| [branding](https://github.com/phosphorworks/branding) | The icons, the palette and the matugen templates |
+
+## Afterglow packages
+
+| Repository | What it is |
+| --- | --- |
+| [afterglow-packages](https://github.com/phosphorworks/afterglow-packages) | The reviewed index of the Luau packages of Afterglow |
+| [afterglow-bad-apple](https://github.com/phosphorworks/afterglow-bad-apple) | A package that plays Bad Apple in braille in a pane |
+
+## Tools and infrastructure
+
+| Repository | What it is |
+| --- | --- |
+| [workspace](https://github.com/phosphorworks/workspace) | The development workspace, which clones the repositories and builds the libraries and apps in one tree, with the shared CI and tooling |
+| [packaging](https://github.com/phosphorworks/packaging) | Package recipes, release workflows and CI images for the apps |
+| [doomfire](https://github.com/phosphorworks/doomfire) | The DOOM fire in a terminal, in C, for terminal benchmarks |
+| [website](https://github.com/phosphorworks/website) | The source of phosphor-works.org, with its guides and API reference |
+| [phosphor-bots](https://github.com/phosphorworks/phosphor-bots) | The Discord bots of the project |
+| [.github](https://github.com/phosphorworks/.github) | This profile of the organization |
+
 ## Contributing
 
-Each repository has a `CONTRIBUTING.md`. To build every repository in one tree, start with
+Each repository has a `CONTRIBUTING.md`. To build the libraries and apps in one tree, start with
 [workspace](https://github.com/phosphorworks/workspace).
